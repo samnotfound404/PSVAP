@@ -1,0 +1,5 @@
+# Dependencies (pyvista, mdanalysis, pyqt6, numpy)
+pyvista
+MDAnalysis
+PyQt6
+numpy
